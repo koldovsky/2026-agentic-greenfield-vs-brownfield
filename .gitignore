@@ -1,0 +1,21 @@
+node_modules
+.DS_Store
+dist
+*.local
+.vite-inspect
+.remote-assets
+components.d.ts
+
+# Claude Code per-machine permission cache (not for sharing)
+.claude/settings.local.json
+
+# Regenerable export artifact
+slides-export.pdf
+
+# Windows Git Bash safety: prevent accidental NUL device files
+nul
+
+# Temp init folder safety
+temp/
+
+.vercel

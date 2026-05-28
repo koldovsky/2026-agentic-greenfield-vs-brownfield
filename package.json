@@ -1,0 +1,28 @@
+{
+  "name": "2026-agentic-greenfield-vs-brownfield",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "build:gh-pages": "slidev build --base /2026-agentic-greenfield-vs-brownfield/",
+    "dev": "slidev --open",
+    "export": "slidev export --per-slide --format pdf",
+    "qr": "node scripts/gen-qr.mjs"
+  },
+  "dependencies": {
+    "@slidev/cli": "52.15.1",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "vue": "^3.5.33"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.60.0",
+    "qrcode": "^1.5.4"
+  },
+  "overrides": {
+    "vite": "8.0.11",
+    "@slidev/cli": {
+      "vite": "8.0.11"
+    }
+  }
+}
